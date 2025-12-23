@@ -1,4 +1,5 @@
 # Amazon Sales Dashboard (Power BI)
+<img width="1138" height="727" alt="amazon" src="https://github.com/user-attachments/assets/90982631-29a3-4a47-8735-81a6b995a82f" />
 
 ## Project Overview
 
